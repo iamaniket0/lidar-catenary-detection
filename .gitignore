@@ -1,0 +1,16 @@
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.venv/
+.vscode/
+.idea/
+*.parquet
+.ipynb_checkpoints/
+dist/
+build/
+*.egg-info/
+.DS_Store
+Thumbs.db
+*.parquet
